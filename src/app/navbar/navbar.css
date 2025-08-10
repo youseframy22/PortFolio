@@ -1,0 +1,21 @@
+.nav-item a {
+  color: white;
+}
+.navbar-brand {
+  font-size: 35px;
+  font-weight: bolder;
+}
+
+.navbar-brand span {
+  font-size: 20px;
+  color: #00e5ff;
+}
+
+.navbar-nav a {
+  font-weight: 600;
+  padding: 0px 35px;
+}
+
+.btn-outline-info {
+  padding: 10px 20px;
+}
